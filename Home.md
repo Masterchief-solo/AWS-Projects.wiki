@@ -1,1 +1,0 @@
-https://github.com/Masterchief-solo/terraform_projects.wiki.git
