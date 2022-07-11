@@ -69,3 +69,21 @@ Note: this is for outbound connectivity
 * private = NAT
 
 ![rt2](https://user-images.githubusercontent.com/90234449/178111380-60534bc7-b424-4c58-ac05-decc683fa4fc.png)
+
+### Create Key Pairs
+
+1. Navigate to the EC2 Dashboard
+2. In the left-hand column, scroll to Network and Security > Click Key pairs
+3. Click **_Create a Key Pair_**
+4. Give your key pair a descriptive name
+5. Choose the Key pair type:
+   * RSA
+   * ED25519
+6. Select your private key format
+   * .pem (For use with OpenSSH)
+   * .ppk (For use with PuTTY
+
+![keyPair1](https://user-images.githubusercontent.com/90234449/178363172-ccbde40e-f0bd-4aa3-9f59-2c6a9899db60.png)
+
+7. Click Create key pair
+
